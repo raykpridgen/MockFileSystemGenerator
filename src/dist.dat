@@ -1,0 +1,95 @@
+# Distribution file for MFSG. Sections: [category.mode]
+# degree: one line of probs for outcome 0, 1, 2, ... (index = degree)
+# type: lines "key prob" (file|folder|symlink)
+# filetypes: lines "key prob" (.txt, .c, ...)
+# permissions: lines "key prob" (0o644, ...)
+# size: lines "label low high prob"
+
+[degree.default]
+0.15 0.17 0.13 0.14 0.05 0.08 0.09 0.06 0.05 0.05 0.03
+
+[degree.high_degree]
+0.05 0.08 0.12 0.16 0.20 0.15 0.10 0.08 0.04 0.02
+
+[degree.low_degree]
+0.25 0.20 0.18 0.12 0.10 0.08 0.04 0.03
+
+[degree.balanced]
+0.10 0.12 0.15 0.15 0.13 0.10 0.08 0.07 0.05 0.03 0.02
+
+[degree.flat]
+0.05 0.10 0.15 0.15 0.15 0.15 0.10 0.05 0.05 0.03 0.02
+
+[type.default]
+file 0.62
+folder 0.36
+symlink 0.02
+
+[type.no_symlink]
+file 0.63
+folder 0.37
+symlink 0
+
+[filetypes.default]
+.txt 0.166
+.csv 0.167
+.json 0.166
+.log 0.167
+.md 0.166
+.xml 0.167
+
+[filetypes.source_tree]
+.c 0.20
+.cpp 0.20
+.h 0.20
+.py 0.15
+.txt 0.10
+.md 0.10
+.json 0.05
+
+[filetypes.logs]
+.log 0.60
+.txt 0.20
+.csv 0.10
+.json 0.10
+
+[permissions.default]
+0o666 0.55
+0o644 0.25
+0o444 0.15
+0o744 0.05
+
+[permissions.open_access]
+0o777 0.40
+0o755 0.40
+0o644 0.20
+
+[permissions.restricted]
+0o600 0.50
+0o644 0.30
+0o400 0.20
+
+[size.default]
+small 0 1000 0.56
+medium 1000 10000 0.41
+large 1000000 5000000 0.03
+
+[size.compact]
+small 0 500 0.50
+medium 500 10000 0.45
+large 10000 100000 0.05
+
+[size.large_files]
+small 0 1000 0.30
+medium 1000 10000 0.31
+large 1000000 5000000 0.39
+
+[size.many_small]
+small 0 2000 0.75
+medium 2000 10000 0.20
+large 10000 500000 0.05
+
+[size.huge_files]
+small 0 10000 0.10
+medium 10000 1000000 0.30
+large 1000000 10000000 0.60
